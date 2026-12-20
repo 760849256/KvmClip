@@ -1,0 +1,21 @@
+# Build outputs (compiled via GitHub Actions and distributed via Releases)
+dist/
+bin/
+obj/
+
+# Local runtime config, logs, and cache
+config.json
+config.json.bak
+config.json.tmp
+*.log
+*.log.old
+Cache/
+
+# IDE & OS artifacts
+.vs/
+.vscode/
+*.user
+*.suo
+Thumbs.db
+Desktop.ini
+.DS_Store
